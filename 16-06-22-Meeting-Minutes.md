@@ -7,11 +7,7 @@ Present:
 
 Apologies:	Giuliano Di Bacco, David Rizo, Martha Thomae
 
-
-
-
-
-## 1. Conceptional cornerstones for the mensural module (continuing last meeting's discussion) {#1-conceptional-cornerstones-for-the-mensural-module-continuing-last-meeting's-discussion}
+## 1. Conceptional cornerstones for the mensural module (continuing last meeting's discussion)
 
 What are the principles for our contributions to the MEI standard (partly so we can properly justify decisions we’ve made). Ideas:
 
@@ -52,7 +48,7 @@ One starting point for an assessment:
         * To what extent can interpretation be removed from the encoding?
 
 
-## 2. Organisational matters {#2-organisational-matters}
+## 2. Organisational matters
 
 
 
@@ -73,6 +69,6 @@ One starting point for an assessment:
         * Wiki – more stable documents (including minutes and structures)
 
 
-## 3. Any other business {#3-any-other-business}
+## 3. Any other business
 
 * MF asking about what he can do to help – discussion of Notre Dame encoding and 
