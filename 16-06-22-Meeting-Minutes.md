@@ -75,6 +75,4 @@ One starting point for an assessment:
 
 ## 3. Any other business {#3-any-other-business}
 
-
-
 * MF asking about what he can do to help – discussion of Notre Dame encoding and 
